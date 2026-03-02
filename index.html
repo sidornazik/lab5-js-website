@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме Сидоровича Назара</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Сидорович Назар</h1>
+        <p>Студент групи КБ-201</p>
+        <p>Місто: Львів</p>
+        <p>Телефон: +380 96 655 69 09</p>
+        <p>Email: sidornazik@gmail.com</p>
+        <button onclick="toggleTheme()">Змінити тему</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Про мене</h2>
+            <p>
+                Я студент 2-го курсу спеціальності «Кібербезпека та захист інформації». 
+                Володію навичками розробки на HTML, Python та C. Маю досвід проектування мереж 
+                у Cisco Packet Tracer та роботи з системами керування базами даних.
+            </p>
+        </section>
+
+        <section>
+            <h2>Навички</h2>
+            <ul>
+                <li><strong>HTML:</strong> Базові знання розмітки сторінок.</li>
+                <li><strong>Python & C:</strong> Основи програмування та розробки алгоритмів.</li>
+                <li><strong>MySQL / phpMyAdmin:</strong> Робота з базами даних.</li>
+                <li><strong>Cisco Packet Tracer:</strong> Проектування та налаштування мереж.</li>
+                <li><strong>Англійська мова:</strong> Рівень B1.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Освіта</h2>
+            <p><strong>2024-2026:</strong> Національний університет «Львівська політехніка» (Кібербезпека).</p>
+            <p>Закінчив Ліцей №75 імені Лесі Українки з поглибленим вивченням англійської мови.</p>
+        </section>
+
+        <section>
+            <h2>Досвід роботи</h2>
+            <p><strong>Продавець-консультант, мережа магазинів «Близенько»</strong></p>
+            <ul>
+                <li>Комунікація з покупцями та допомога у виборі.</li>
+                <li>Вирішення конфліктних ситуацій.</li>
+                <li>Контроль якості товарів.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Сидорович Назар</p>
+        <div id="storage-info"></div>
+    </footer>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3>Зворотній зв'язок</h3>
+            <form action="https://formspree.io/f/xgoljvvv" method="POST">
+                <input type="text" name="name" placeholder="Ім'я" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="tel" name="phone" placeholder="Телефон">
+                <textarea name="message" placeholder="Ваше повідомлення" required></textarea>
+                <button type="submit">Відправити</button>
+            </form>
+            <button onclick="closeModal()" style="margin-top: 10px;">Закрити</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
